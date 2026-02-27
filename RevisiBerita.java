@@ -74,12 +74,12 @@ public class Berita {
             int p = sc.nextInt(); sc.nextLine();
 
             if (p == 1) {
-             System.out.println("\n Masukkan Teks Berita: ");
+             System.out.print("\n Masukkan Teks Berita: ");
              String berita = sc.nextLine();
             nts.insert(berita);
             }
             else if (p == 2) {
-                System.out.println("\n Masukkan nomor urut berita yang ingin dihapus: ");
+                System.out.print("\n Masukkan nomor urut berita yang ingin dihapus: ");
                 int nomor = sc.nextInt();
                 sc.nextLine();
                 nts.delete(nomor);
